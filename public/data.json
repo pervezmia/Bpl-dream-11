@@ -1,0 +1,52 @@
+[
+  {
+    "playerName": "Babar Azam",
+    "playerCountry": "Pakistan",
+    "playerType": "Batsman",
+    "rating": 92,
+    "bowlingStyle": "Right-arm offbreak",
+    "batingStyle": "Right-hand bat",
+    "price": 1400,
+    "img": "https://i.ibb.co.com/MDdJRR5r/babor-azam.webp"
+  },
+  {
+    "playerName": "Ben Stokes",
+    "playerCountry": "England",
+    "playerType": "All-rounder",
+    "rating": 90,
+    "bowlingStyle": "Left-arm fast-medium",
+    "batingStyle": "Left-hand bat",
+    "price": 1600,
+    "img": "https://i.ibb.co.com/svY7yGCW/Ben-Stokes.gif"
+  },
+  {
+    "playerName": "Kane Williamson",
+    "playerCountry": "New Zealand",
+    "playerType": "Batsman",
+    "rating": 91,
+    "bowlingStyle": "Right-arm offbreak",
+    "batingStyle": "Right-hand bat",
+    "price": 1300,
+    "img": "https://i.ibb.co.com/VW3TYRWz/Kane-Williamson.webp"
+  },
+  {
+    "playerName": "Mitchell Starc",
+    "playerCountry": "Australia",
+    "playerType": "Bowler",
+    "rating": 89,
+    "bowlingStyle": "Left-arm fast",
+    "batingStyle": "Left-hand bat",
+    "price": 145000,
+    "img": "https://i.ibb.co.com/SXhzB5xL/mitchell.avif"
+  },
+  {
+    "playerName": "Jos Buttler",
+    "playerCountry": "England",
+    "playerType": "Wicketkeeper-Batsman",
+    "rating": 90,
+    "bowlingStyle": "N/A",
+    "batingStyle": "Right-hand bat",
+    "price": 1500,
+    "img": "https://i.ibb.co.com/CsJqqBpM/Jos-Buttler.webp"
+  }
+]
